@@ -1,0 +1,20 @@
+{
+  "manifest": {
+    "manifestVersion": "1.0",
+    "publishingInformation": {
+      "locales": {
+        "en-US": {
+          "name": "Smart Buddy",
+          "summary": "Ask Claude questions by voice",
+          "description": "Sends your spoken question to Claude and reads the answer.",
+          "examplePhrases": [
+            "Alexa, open smart buddy"
+          ]
+        }
+      }
+    },
+    "apis": {
+      "custom": {}
+    }
+  }
+}
